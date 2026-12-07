@@ -15,7 +15,7 @@ other information that should be provided before the tool is installed.
    :target: https://github.com/electux/gen_efi_app/actions/workflows/gen_efi_app_python_checker.yml
 
 .. |gen_efi_app python package| image:: https://github.com/electux/gen_efi_app/actions/workflows/gen_efi_app_package_checker.yml/badge.svg
-   :target: https://github.com/electux/gen_efi_app/actions/workflows/gen_efi_app_package.yml
+   :target: https://github.com/electux/gen_efi_app/actions/workflows/gen_efi_app_package_checker.yml
 
 .. |gen_efi_app interface checker| image:: https://github.com/electux/gen_efi_app/actions/workflows/gen_efi_app_interface_checker.yml/badge.svg
    :target: https://github.com/electux/gen_efi_app/actions/workflows/gen_efi_app_interface_checker.yml
@@ -62,10 +62,8 @@ To install **gen_efi_app** type the following
     cd gen_efi_app-x.y.z/
     # python3
     wget https://bootstrap.pypa.io/get-pip.py
-    python3 get-pip.py 
-    python3 -m pip install --upgrade setuptools
-    python3 -m pip install --upgrade pip
-    python3 -m pip install --upgrade build
+    python3 get-pip.py
+    python3 -m pip install --upgrade pip setuptools packaging build
     pip3 install -r requirements.txt
     python3 -m build --no-isolation --wheel
     pip3 install ./dist/gen_efi_app-*-py3-none-any.whl
